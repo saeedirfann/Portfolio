@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saeed Irfan | Backend Developer & Product Architect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="logo">SAEED / ARCHITECT.MODE</div>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#projects">Projects</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#services">Services</a>
+      <a href="#milestones">Milestones</a>
+    </nav>
+  </header>
+
+  <div class="shell">
+    <aside class="left-rail">
+      <section class="rail-widget">
+        <h3>Profile</h3>
+        <p>Saeed Irfan</p>
+        <p>Backend Developer</p>
+        <p>Product Architect</p>
+        <small>UCP Cybersecurity • Semester 3</small>
+      </section>
+
+      <section class="rail-widget">
+        <h3>System Health</h3>
+        <div class="status ok">API Gateway: ONLINE</div>
+        <div class="status ok">DB Cluster: STABLE</div>
+        <div class="status warn">Queue Load: MEDIUM</div>
+      </section>
+
+      <section class="rail-widget">
+        <h3>Current Focus</h3>
+        <p id="focus-rotate"></p>
+      </section>
+    </aside>
+
+    <main class="content">
+      <section id="dashboard" class="dashboard reveal">
+        <div class="intro">
+          <p class="kicker">Backend + Product Thinking</p>
+          <h1>Building reliable backend systems with clean architecture.</h1>
+          <p>
+            I design beginner-friendly APIs, organize services properly, and transform ideas into scalable backend products.
+          </p>
+          <div class="actions">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#services" class="btn">Explore Services</a>
+          </div>
+        </div>
+
+        <div class="api-monitor">
+          <div class="monitor-head">live-endpoint-monitor</div>
+          <div class="monitor-body" id="api-log"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="section reveal">
+        <h2>Beginner-Friendly Backend Projects</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-screen">Library API
+GET /books
+POST /borrow</div>
+            <h3>Library Management API</h3>
+            <p>Handles books, students, and borrowing records with simple authentication.</p>
+            <small>Node.js • Express • MongoDB</small>
+          </article>
+          <article class="card">
+            <div class="card-screen">URL Shortener
+POST /create
+GET /:code</div>
+            <h3>ShortLink Service</h3>
+            <p>Shortens links, stores redirect history, and tracks click count analytics.</p>
+            <small>FastAPI • PostgreSQL</small>
+          </article>
+          <article class="card">
+            <div class="card-screen">Expense Backend
+JWT + Categories</div>
+            <h3>Student Expense API</h3>
+            <p>Budget and transaction backend with user-wise protected records.</p>
+            <small>Express • JWT • PostgreSQL</small>
+          </article>
+          <article class="card">
+            <div class="card-screen">Notifier Queue
+Worker: active</div>
+            <h3>Campus Notification Service</h3>
+            <p>Sends announcement notifications using queue-worker pattern and scheduling.</p>
+            <small>Node.js • Redis • Workers</small>
+          </article>
+        </div>
+      </section>
+
+      <section id="architecture" class="section reveal">
+        <h2>Architecture Playground</h2>
+        <div class="architecture-grid">
+          <article class="arch-box">
+            <h3>Service Blueprint</h3>
+            <pre>[Client]
+  |
+[Gateway]
+  +--> [Auth Service]
+  +--> [App Service]
+  +--> [Notification Worker]
+          |
+       [Redis Queue]</pre>
+          </article>
+          <article class="arch-box stats">
+            <h3>Build Metrics</h3>
+            <p><span data-count="18" class="count">0</span> APIs Designed</p>
+            <p><span data-count="9" class="count">0</span> DB Schemas Created</p>
+            <p><span data-count="14" class="count">0</span> Architecture Diagrams</p>
+          </article>
+          <article class="arch-box">
+            <h3>Stack Map</h3>
+            <div class="stack-tags">
+              <span>Node.js</span><span>FastAPI</span><span>Express</span><span>PostgreSQL</span>
+              <span>MongoDB</span><span>Redis</span><span>Docker</span><span>REST APIs</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="services" class="section reveal">
+        <h2>What I Can Build</h2>
+        <div class="service-grid">
+          <article>
+            <h3>API Development</h3>
+            <p>Developing clean and scalable APIs with meaningful endpoints and validation.</p>
+          </article>
+          <article>
+            <h3>Product Architecture</h3>
+            <p>Planning modules, workflows, and data flow for maintainable backend products.</p>
+          </article>
+          <article>
+            <h3>Student Project Guidance</h3>
+            <p>Helping beginners design backend structure and deployment strategy.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="milestones" class="section reveal">
+        <h2>Milestones & Highlights</h2>
+        <div class="milestone-grid">
+          <article>
+            <h3>Architecture Progress</h3>
+            <p>Built layered backend structures for student-focused products with clear module boundaries.</p>
+          </article>
+          <article>
+            <h3>Backend Consistency</h3>
+            <p>Standardized API patterns and validation flow across beginner project templates.</p>
+          </article>
+          <article>
+            <h3>Learning Momentum</h3>
+            <p>Actively improving database design and deployment practices for reliable product delivery.</p>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer">
+        © <span id="year"></span> Saeed Irfan • Backend Developer & Product Architect • UCP
+      </footer>
+    </main>
+
+    <aside class="right-rail">
+      <section class="right-widget">
+        <h3>Uptime</h3>
+        <p><strong>99.9%</strong> this week</p>
+      </section>
+      <section class="right-widget">
+        <h3>Response Time</h3>
+        <p><strong>84ms</strong> average</p>
+      </section>
+      <section class="right-widget">
+        <h3>Deployment Zone</h3>
+        <p>Containers + Cloud Run</p>
+      </section>
+      <section class="right-widget">
+        <h3>Current Sprint</h3>
+        <p>API optimization + docs</p>
+      </section>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
